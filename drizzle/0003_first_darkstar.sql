@@ -1,0 +1,1 @@
+ALTER TABLE `cashflow` MODIFY COLUMN `account` enum('KBank-225','KBank-051','SCB') NOT NULL DEFAULT 'KBank-225';
